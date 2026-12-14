@@ -9,7 +9,7 @@ HTML_CONTENT = """<!DOCTYPE html>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Bahrie Veseli | Personal Portfolio</title>
 
-    <style>
+   <style>
         * {
             margin: 0;
             padding: 0;
@@ -38,12 +38,25 @@ HTML_CONTENT = """<!DOCTYPE html>
             position: sticky;
             top: 0;
             z-index: 100;
+            border-bottom: 1px solid #1e293b;
         }
 
         .logo {
             font-size: 24px;
             font-weight: bold;
-            color: #38bdf8;
+            color: #10b981;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .badge {
+            background-color: #10b981;
+            color: #0f172a;
+            font-size: 12px;
+            font-weight: bold;
+            padding: 2px 8px;
+            border-radius: 12px;
         }
 
         nav ul {
@@ -53,7 +66,7 @@ HTML_CONTENT = """<!DOCTYPE html>
         }
 
         nav ul a:hover {
-            color: #38bdf8;
+            color: #10b981;
         }
 
         .hero {
@@ -75,7 +88,7 @@ HTML_CONTENT = """<!DOCTYPE html>
         }
 
         .hero h1 span {
-            color: #38bdf8;
+            color: #10b981;
         }
 
         .hero p {
@@ -85,7 +98,7 @@ HTML_CONTENT = """<!DOCTYPE html>
         }
 
         .subtitle {
-            color: #38bdf8;
+            color: #10b981;
             font-weight: bold;
         }
 
@@ -93,7 +106,7 @@ HTML_CONTENT = """<!DOCTYPE html>
             width: 230px;
             height: 230px;
             border-radius: 50%;
-            background: linear-gradient(135deg, #38bdf8, #6366f1);
+            background: linear-gradient(135deg, #10b981, #0284c7);
             display: flex;
             justify-content: center;
             align-items: center;
@@ -101,13 +114,13 @@ HTML_CONTENT = """<!DOCTYPE html>
             font-weight: bold;
             color: white;
             flex-shrink: 0;
-            box-shadow: 0 0 40px #38bdf855;
+            box-shadow: 0 0 40px #10b98144;
         }
 
         .btn {
             display: inline-block;
             padding: 12px 25px;
-            background-color: #38bdf8;
+            background-color: #10b981;
             color: #0f172a;
             border-radius: 7px;
             font-weight: bold;
@@ -115,7 +128,8 @@ HTML_CONTENT = """<!DOCTYPE html>
         }
 
         .btn:hover {
-            background-color: #0ea5e9;
+            background-color: #059669;
+            color: #ffffff;
             transform: translateY(-3px);
         }
 
@@ -127,7 +141,7 @@ HTML_CONTENT = """<!DOCTYPE html>
             font-size: 32px;
             text-align: center;
             margin-bottom: 40px;
-            color: #38bdf8;
+            color: #10b981;
         }
 
         .about {
@@ -158,11 +172,11 @@ HTML_CONTENT = """<!DOCTYPE html>
 
         .skill-card:hover {
             transform: translateY(-5px);
-            border-color: #38bdf8;
+            border-color: #10b981;
         }
 
         .skill-card h3 {
-            color: #38bdf8;
+            color: #10b981;
             margin-bottom: 15px;
         }
 
@@ -179,14 +193,14 @@ HTML_CONTENT = """<!DOCTYPE html>
         .education-card {
             background-color: #17243b;
             padding: 25px;
-            border-left: 4px solid #38bdf8;
+            border-left: 4px solid #10b981;
             border-radius: 8px;
             margin-bottom: 20px;
         }
 
         .experience-card h3,
         .education-card h3 {
-            color: #38bdf8;
+            color: #10b981;
             margin-bottom: 6px;
         }
 
@@ -222,7 +236,7 @@ HTML_CONTENT = """<!DOCTYPE html>
         }
 
         .contact a {
-            color: #38bdf8;
+            color: #10b981;
         }
 
         footer {
@@ -230,6 +244,7 @@ HTML_CONTENT = """<!DOCTYPE html>
             padding: 20px;
             background-color: #111c32;
             color: #94a3b8;
+            border-top: 1px solid #1e293b;
         }
 
         @media (max-width: 768px) {
